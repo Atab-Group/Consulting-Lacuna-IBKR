@@ -129,7 +129,7 @@ that use it. Read the key out of that output, then run both lines, putting the
 key where the example has it:
 
 ```bash
-claude plugin marketplace add Atab-Group/Lacuna-IBKR
+claude plugin marketplace add Atab-Group/Consulting-Lacuna-IBKR
 claude plugin install ibkr@lacuna-ibkr -y --config ibkr_token=THE_KEY_SETUP_PRINTED
 ```
 

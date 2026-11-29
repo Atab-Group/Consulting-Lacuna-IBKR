@@ -175,7 +175,7 @@ cat <<REGISTER
 To use it from every Claude session, and from Cowork, register the plugin with
 the key for this computer. Run these two lines once:
 
-  claude plugin marketplace add Atab-Group/Lacuna-IBKR
+  claude plugin marketplace add Atab-Group/Consulting-Lacuna-IBKR
   claude plugin install ibkr@lacuna-ibkr -y --config ibkr_token=${TOKEN}
 
 Then, from any folder at all: "what did Apple do yesterday?"
