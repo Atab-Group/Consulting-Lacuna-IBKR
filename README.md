@@ -37,7 +37,7 @@ Clone it and run the setup script. There is only one path, because the plugin
 needs a key that only this machine can mint:
 
 ```
-git clone https://github.com/Atab-Group/Lacuna-IBKR.git
+git clone https://github.com/Atab-Group/Consulting-Lacuna-IBKR.git
 cd Lacuna-IBKR && ./setup.sh
 ```
 
@@ -47,7 +47,7 @@ the market data service, and prints the two lines that register the plugin with
 that key:
 
 ```
-claude plugin marketplace add Atab-Group/Lacuna-IBKR
+claude plugin marketplace add Atab-Group/Consulting-Lacuna-IBKR
 claude plugin install ibkr@lacuna-ibkr -y --config ibkr_token=<the key it printed>
 ```
 

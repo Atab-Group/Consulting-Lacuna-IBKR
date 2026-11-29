@@ -2,7 +2,7 @@
 
 If you were given the repository link, clone it and work inside it:
 
-    git clone https://github.com/Atab-Group/Lacuna-IBKR.git && cd Lacuna-IBKR
+    git clone https://github.com/Atab-Group/Consulting-Lacuna-IBKR.git && cd Lacuna-IBKR
 
 If you were given a bundle file instead, unpack it in this directory:
 

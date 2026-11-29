@@ -2,7 +2,7 @@
   "name": "lacuna-ibkr",
   "owner": {
     "name": "Lacuna",
-    "url": "https://github.com/Atab-Group/Lacuna-IBKR"
+    "url": "https://github.com/Atab-Group/Consulting-Lacuna-IBKR"
   },
   "metadata": {
     "description": "Read-only Interactive Brokers market data for Claude Code and other AI agents.",
